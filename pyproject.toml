@@ -9,6 +9,7 @@ description = "Back up contacts and SMS from old keypad (feature) phones over US
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
+#-
 dependencies = ["pyserial>=3.5"]
 keywords = ["feature phone", "keypad phone", "backup", "contacts", "sms", "at commands", "pyserial", "samsung"]
 classifiers = [
